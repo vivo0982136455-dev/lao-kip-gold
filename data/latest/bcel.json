@@ -6,56 +6,56 @@
   "kind": "bank",
   "same_day_updates": true,
   "stale": false,
-  "last_success_at": "2026-12-01T16:44:39.710Z",
+  "last_success_at": "2026-12-03T16:42:23.406Z",
   "last_error": null,
   "records": [
     {
       "source": "bcel",
       "metric": "USD_LAK_buy",
-      "value": 22394,
+      "value": 22415,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     },
     {
       "source": "bcel",
       "metric": "USD_LAK_sell",
-      "value": 22728,
+      "value": 22739,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_buy",
-      "value": 665.81,
+      "value": 665.56,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_sell",
-      "value": 679.09,
+      "value": 678.84,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_buy",
-      "value": 3354,
+      "value": 3361,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_sell",
-      "value": 3420,
+      "value": 3427,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-01T16:44:31.509Z",
-      "source_date": "2026-12-01"
+      "fetched_at": "2026-12-03T16:42:21.824Z",
+      "source_date": "2026-12-03"
     }
   ]
 }
