@@ -6,32 +6,32 @@
   "kind": "market",
   "shown_as": "reference",
   "stale": false,
-  "last_success_at": "2026-12-03T16:42:20.200Z",
+  "last_success_at": "2026-12-04T09:02:11.385Z",
   "last_error": null,
   "records": [
     {
       "source": "fx-market",
       "metric": "USD_LAK",
-      "value": 22556.582853,
+      "value": 22513.039641,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-03T16:42:19.709Z",
-      "source_date": "2026-12-03T00:02:31.000Z"
+      "fetched_at": "2026-12-04T09:02:10.921Z",
+      "source_date": "2026-12-04T00:02:32.000Z"
     },
     {
       "source": "fx-market",
       "metric": "USD_THB",
-      "value": 34.038058,
+      "value": 33.839513,
       "unit": "THB per USD",
-      "fetched_at": "2026-12-03T16:42:19.709Z",
-      "source_date": "2026-12-03T00:02:31.000Z"
+      "fetched_at": "2026-12-04T09:02:10.921Z",
+      "source_date": "2026-12-04T00:02:32.000Z"
     },
     {
       "source": "fx-market",
       "metric": "THB_LAK",
-      "value": 662.6871,
+      "value": 665.2885,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-03T16:42:19.709Z",
-      "source_date": "2026-12-03T00:02:31.000Z"
+      "fetched_at": "2026-12-04T09:02:10.921Z",
+      "source_date": "2026-12-04T00:02:32.000Z"
     }
   ]
 }
