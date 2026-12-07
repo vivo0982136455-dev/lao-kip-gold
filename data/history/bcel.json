@@ -280,5 +280,11 @@
 {"source":"bcel","metric":"THB_LAK_buy","value":665.36,"unit":"LAK per THB","fetched_at":"2026-12-04T09:02:13.108Z","source_date":"2026-12-04"},
 {"source":"bcel","metric":"THB_LAK_sell","value":678.64,"unit":"LAK per THB","fetched_at":"2026-12-04T09:02:13.108Z","source_date":"2026-12-04"},
 {"source":"bcel","metric":"USD_LAK_buy","value":22428,"unit":"LAK per USD","fetched_at":"2026-12-04T09:02:13.108Z","source_date":"2026-12-04"},
-{"source":"bcel","metric":"USD_LAK_sell","value":22752,"unit":"LAK per USD","fetched_at":"2026-12-04T09:02:13.108Z","source_date":"2026-12-04"}
+{"source":"bcel","metric":"USD_LAK_sell","value":22752,"unit":"LAK per USD","fetched_at":"2026-12-04T09:02:13.108Z","source_date":"2026-12-04"},
+{"source":"bcel","metric":"CNY_LAK_buy","value":3361,"unit":"LAK per CNY","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"},
+{"source":"bcel","metric":"CNY_LAK_sell","value":3427,"unit":"LAK per CNY","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"},
+{"source":"bcel","metric":"THB_LAK_buy","value":665.26,"unit":"LAK per THB","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"},
+{"source":"bcel","metric":"THB_LAK_sell","value":678.54,"unit":"LAK per THB","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"},
+{"source":"bcel","metric":"USD_LAK_buy","value":22407,"unit":"LAK per USD","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"},
+{"source":"bcel","metric":"USD_LAK_sell","value":22741,"unit":"LAK per USD","fetched_at":"2026-12-07T03:58:47.451Z","source_date":"2026-12-07"}
 ]
