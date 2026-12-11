@@ -8,120 +8,120 @@
   "route_note": null,
   "cross_check": null,
   "stale": false,
-  "last_success_at": "2026-12-10T03:53:56.252Z",
+  "last_success_at": "2026-12-11T09:34:17.721Z",
   "last_error": null,
   "records": [
     {
       "source": "bol",
       "metric": "USD_LAK_buy",
-      "value": 22495,
+      "value": 22511,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "USD_LAK_sell",
-      "value": 22718,
+      "value": 22734,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "THB_LAK_buy",
       "value": 668.4,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "THB_LAK_sell",
       "value": 678.4,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "CNY_LAK_buy",
       "value": 3354,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "CNY_LAK_sell",
       "value": 3379,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "GBP_LAK_buy",
-      "value": 29128,
+      "value": 28883,
       "unit": "LAK per GBP",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "GBP_LAK_sell",
-      "value": 29710,
+      "value": 29460,
       "unit": "LAK per GBP",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "EUR_LAK_buy",
-      "value": 24545,
+      "value": 24330,
       "unit": "LAK per EUR",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "EUR_LAK_sell",
-      "value": 24793,
+      "value": 24576,
       "unit": "LAK per EUR",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "JPY_LAK_buy",
-      "value": 141.17,
+      "value": 140.68,
       "unit": "LAK per JPY",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "JPY_LAK_sell",
-      "value": 143.99,
+      "value": 143.49,
       "unit": "LAK per JPY",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "KRW_LAK_buy",
-      "value": 16.54,
+      "value": 16.4,
       "unit": "LAK per KRW",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     },
     {
       "source": "bol",
       "metric": "KRW_LAK_sell",
-      "value": 16.85,
+      "value": 16.71,
       "unit": "LAK per KRW",
-      "fetched_at": "2026-12-10T03:53:53.657Z",
-      "source_date": "2026-12-10"
+      "fetched_at": "2026-12-11T09:34:08.273Z",
+      "source_date": "2026-12-11"
     }
   ]
 }
