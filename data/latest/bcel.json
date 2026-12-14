@@ -6,56 +6,56 @@
   "kind": "bank",
   "same_day_updates": true,
   "stale": false,
-  "last_success_at": "2026-12-11T09:34:30.447Z",
+  "last_success_at": "2026-12-14T10:17:59.765Z",
   "last_error": null,
   "records": [
     {
       "source": "bcel",
       "metric": "USD_LAK_buy",
-      "value": 22405,
+      "value": 22393,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     },
     {
       "source": "bcel",
       "metric": "USD_LAK_sell",
-      "value": 22736,
+      "value": 22724,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_buy",
       "value": 665.23,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_sell",
       "value": 678.51,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_buy",
-      "value": 3359,
+      "value": 3358,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_sell",
-      "value": 3425,
+      "value": 3424,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-11T09:34:22.240Z",
-      "source_date": "2026-12-11"
+      "fetched_at": "2026-12-14T10:17:51.572Z",
+      "source_date": "2026-12-14"
     }
   ]
 }
