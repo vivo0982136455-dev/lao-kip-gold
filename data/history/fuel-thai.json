@@ -267,5 +267,8 @@
 {"source":"fuel-thai","metric":"gasohol95","value":38.19,"unit":"THB per litre","fetched_at":"2026-12-13T22:34:45.579Z","source_date":"2026-12-14"},
 {"source":"fuel-thai","metric":"diesel","value":38.64,"unit":"THB per litre","fetched_at":"2026-12-15T07:47:49.185Z","source_date":"2026-12-15"},
 {"source":"fuel-thai","metric":"gasohol91","value":37.82,"unit":"THB per litre","fetched_at":"2026-12-15T07:47:49.185Z","source_date":"2026-12-15"},
-{"source":"fuel-thai","metric":"gasohol95","value":38.19,"unit":"THB per litre","fetched_at":"2026-12-15T07:47:49.185Z","source_date":"2026-12-15"}
+{"source":"fuel-thai","metric":"gasohol95","value":38.19,"unit":"THB per litre","fetched_at":"2026-12-15T07:47:49.185Z","source_date":"2026-12-15"},
+{"source":"fuel-thai","metric":"diesel","value":38.64,"unit":"THB per litre","fetched_at":"2026-12-16T03:15:52.671Z","source_date":"2026-12-16"},
+{"source":"fuel-thai","metric":"gasohol91","value":37.82,"unit":"THB per litre","fetched_at":"2026-12-16T03:15:52.671Z","source_date":"2026-12-16"},
+{"source":"fuel-thai","metric":"gasohol95","value":38.19,"unit":"THB per litre","fetched_at":"2026-12-16T03:15:52.671Z","source_date":"2026-12-16"}
 ]
