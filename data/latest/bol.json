@@ -7,9 +7,12 @@
   "route": "direct",
   "route_note": null,
   "cross_check": null,
-  "stale": false,
+  "stale": true,
   "last_success_at": "2026-12-16T14:39:20.766Z",
-  "last_error": null,
+  "last_error": {
+    "message": "bank's page: read ECONNRESET · mirror: Missing or bad \"date\": undefined",
+    "at": "2026-12-16T22:25:49.737Z"
+  },
   "records": [
     {
       "source": "bol",
