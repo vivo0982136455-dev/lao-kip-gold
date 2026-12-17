@@ -6,56 +6,56 @@
   "kind": "bank",
   "same_day_updates": true,
   "stale": false,
-  "last_success_at": "2026-12-16T03:16:02.136Z",
+  "last_success_at": "2026-12-17T02:35:35.718Z",
   "last_error": null,
   "records": [
     {
       "source": "bcel",
       "metric": "USD_LAK_buy",
-      "value": 22408,
+      "value": 22426,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     },
     {
       "source": "bcel",
       "metric": "USD_LAK_sell",
-      "value": 22729,
+      "value": 22745,
       "unit": "LAK per USD",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_buy",
-      "value": 665.78,
+      "value": 665.63,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     },
     {
       "source": "bcel",
       "metric": "THB_LAK_sell",
-      "value": 679.06,
+      "value": 678.91,
       "unit": "LAK per THB",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_buy",
       "value": 3356,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     },
     {
       "source": "bcel",
       "metric": "CNY_LAK_sell",
       "value": 3422,
       "unit": "LAK per CNY",
-      "fetched_at": "2026-12-16T03:15:54.257Z",
-      "source_date": "2026-12-16"
+      "fetched_at": "2026-12-17T02:35:27.423Z",
+      "source_date": "2026-12-17"
     }
   ]
 }
