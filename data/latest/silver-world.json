@@ -5,16 +5,16 @@
   "license": "Free public API, no key",
   "kind": "market",
   "stale": false,
-  "last_success_at": "2026-12-17T08:58:10.006Z",
+  "last_success_at": "2026-12-17T15:33:33.476Z",
   "last_error": null,
   "records": [
     {
       "source": "silver-world",
       "metric": "XAG_USD",
-      "value": 43.298,
+      "value": 43.1,
       "unit": "USD per troy oz",
-      "fetched_at": "2026-12-17T08:58:09.862Z",
-      "source_date": "2026-12-17T08:58:06.000Z"
+      "fetched_at": "2026-12-17T15:33:33.361Z",
+      "source_date": "2026-12-17T15:33:06.000Z"
     }
   ]
 }
