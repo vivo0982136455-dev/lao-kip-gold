@@ -3310,5 +3310,7 @@
 {"source":"gold-lbb","metric":"buy_g","value":2701600,"unit":"LAK per gram","fetched_at":"2026-12-17T02:35:26.586Z","source_date":"2026-12-17T01:41:00.000Z"},
 {"source":"gold-lbb","metric":"sell_g","value":2728200,"unit":"LAK per gram","fetched_at":"2026-12-17T02:35:26.586Z","source_date":"2026-12-17T01:41:00.000Z"},
 {"source":"gold-lbb","metric":"buy_g","value":2715800,"unit":"LAK per gram","fetched_at":"2026-12-18T02:50:04.287Z","source_date":"2026-12-18T02:42:00.000Z"},
-{"source":"gold-lbb","metric":"sell_g","value":2742400,"unit":"LAK per gram","fetched_at":"2026-12-18T02:50:04.287Z","source_date":"2026-12-18T02:42:00.000Z"}
+{"source":"gold-lbb","metric":"sell_g","value":2742400,"unit":"LAK per gram","fetched_at":"2026-12-18T02:50:04.287Z","source_date":"2026-12-18T02:42:00.000Z"},
+{"source":"gold-lbb","metric":"buy_g","value":2722600,"unit":"LAK per gram","fetched_at":"2026-12-18T08:55:25.268Z","source_date":"2026-12-18T08:08:00.000Z"},
+{"source":"gold-lbb","metric":"sell_g","value":2749200,"unit":"LAK per gram","fetched_at":"2026-12-18T08:55:25.268Z","source_date":"2026-12-18T08:08:00.000Z"}
 ]
