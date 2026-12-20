@@ -5,7 +5,7 @@
   "license": "Public price lists of the fuel companies",
   "kind": "market",
   "stale": false,
-  "last_success_at": "2026-12-19T18:38:07.313Z",
+  "last_success_at": "2026-12-20T19:39:43.693Z",
   "last_error": null,
   "records": [
     {
@@ -13,24 +13,24 @@
       "metric": "diesel",
       "value": 38.64,
       "unit": "THB per litre",
-      "fetched_at": "2026-12-19T18:38:06.226Z",
-      "source_date": "2026-12-20"
+      "fetched_at": "2026-12-20T19:39:42.736Z",
+      "source_date": "2026-12-21"
     },
     {
       "source": "fuel-thai",
       "metric": "gasohol95",
       "value": 38.19,
       "unit": "THB per litre",
-      "fetched_at": "2026-12-19T18:38:06.226Z",
-      "source_date": "2026-12-20"
+      "fetched_at": "2026-12-20T19:39:42.736Z",
+      "source_date": "2026-12-21"
     },
     {
       "source": "fuel-thai",
       "metric": "gasohol91",
       "value": 37.82,
       "unit": "THB per litre",
-      "fetched_at": "2026-12-19T18:38:06.226Z",
-      "source_date": "2026-12-20"
+      "fetched_at": "2026-12-20T19:39:42.736Z",
+      "source_date": "2026-12-21"
     }
   ]
 }
