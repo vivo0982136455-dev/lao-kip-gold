@@ -333,5 +333,6 @@
 {"source":"silver-world","metric":"XAG_USD","value":42.907,"unit":"USD per troy oz","fetched_at":"2026-12-20T10:57:33.528Z","source_date":"2026-12-20T10:57:30.000Z"},
 {"source":"silver-world","metric":"XAG_USD","value":42.907,"unit":"USD per troy oz","fetched_at":"2026-12-20T15:55:04.789Z","source_date":"2026-12-20T15:55:01.000Z"},
 {"source":"silver-world","metric":"XAG_USD","value":42.907,"unit":"USD per troy oz","fetched_at":"2026-12-20T19:39:40.737Z","source_date":"2026-12-20T19:39:31.000Z"},
-{"source":"silver-world","metric":"XAG_USD","value":42.907,"unit":"USD per troy oz","fetched_at":"2026-12-20T22:54:57.466Z","source_date":"2026-12-20T22:54:31.000Z"}
+{"source":"silver-world","metric":"XAG_USD","value":42.907,"unit":"USD per troy oz","fetched_at":"2026-12-20T22:54:57.466Z","source_date":"2026-12-20T22:54:31.000Z"},
+{"source":"silver-world","metric":"XAG_USD","value":43.372,"unit":"USD per troy oz","fetched_at":"2026-12-21T01:38:30.984Z","source_date":"2026-12-21T01:38:02.000Z"}
 ]

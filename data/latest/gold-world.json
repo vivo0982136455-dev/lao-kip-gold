@@ -5,16 +5,16 @@
   "license": "Free public API, no key",
   "kind": "market",
   "stale": false,
-  "last_success_at": "2026-12-18T23:11:43.524Z",
+  "last_success_at": "2026-12-21T01:38:30.983Z",
   "last_error": null,
   "records": [
     {
       "source": "gold-world",
       "metric": "XAU_USD",
-      "value": 3657.88,
+      "value": 3672.65,
       "unit": "USD per troy oz",
-      "fetched_at": "2026-12-18T23:11:43.349Z",
-      "source_date": "2026-12-18T22:08:00.574Z"
+      "fetched_at": "2026-12-21T01:38:30.853Z",
+      "source_date": "2026-12-21T01:23:00.585Z"
     }
   ]
 }
