@@ -5,24 +5,24 @@
   "license": "Public price shown on the LBB website",
   "kind": "bank",
   "stale": false,
-  "last_success_at": "2026-12-21T17:29:25.480Z",
+  "last_success_at": "2026-12-22T04:27:32.817Z",
   "last_error": null,
   "records": [
     {
       "source": "gold-lbb",
       "metric": "buy_g",
-      "value": 2697000,
+      "value": 2662400,
       "unit": "LAK per gram",
-      "fetched_at": "2026-12-21T17:29:24.705Z",
-      "source_date": "2026-12-21T08:05:00.000Z"
+      "fetched_at": "2026-12-22T04:27:32.005Z",
+      "source_date": "2026-12-22T04:13:00.000Z"
     },
     {
       "source": "gold-lbb",
       "metric": "sell_g",
-      "value": 2723600,
+      "value": 2689000,
       "unit": "LAK per gram",
-      "fetched_at": "2026-12-21T17:29:24.705Z",
-      "source_date": "2026-12-21T08:05:00.000Z"
+      "fetched_at": "2026-12-22T04:27:32.005Z",
+      "source_date": "2026-12-22T04:13:00.000Z"
     }
   ]
 }
