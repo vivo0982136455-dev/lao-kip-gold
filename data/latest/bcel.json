@@ -5,9 +5,12 @@
   "license": "Public rates on the BCEL website",
   "kind": "bank",
   "same_day_updates": true,
-  "stale": false,
+  "stale": true,
   "last_success_at": "2026-12-23T03:26:45.448Z",
-  "last_error": null,
+  "last_error": {
+    "message": "Download failed (https://www.bcel.com.la/bcel/exchange-rate.html?lang=en): fetch failed",
+    "at": "2026-12-23T17:38:57.106Z"
+  },
   "records": [
     {
       "source": "bcel",

@@ -5,9 +5,12 @@
   "license": "Public rates on the BCEL website",
   "kind": "bank",
   "same_day_updates": true,
-  "stale": false,
+  "stale": true,
   "last_success_at": "2026-12-22T18:22:48.378Z",
-  "last_error": null,
+  "last_error": {
+    "message": "Download failed (https://www.bcel.com.la/bcel/home.html?lang=en): fetch failed",
+    "at": "2026-12-23T17:39:01.935Z"
+  },
   "records": [
     {
       "source": "bcel-deposit",
