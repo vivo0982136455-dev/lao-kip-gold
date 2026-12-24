@@ -7,9 +7,12 @@
   "route": "direct",
   "route_note": null,
   "cross_check": null,
-  "stale": false,
+  "stale": true,
   "last_success_at": "2026-12-24T02:48:03.003Z",
-  "last_error": null,
+  "last_error": {
+    "message": "bank's page: the rate table (\"Currency Code | Buy Rates | Sell Rates\") is not on the page · mirror: Missing or bad \"date\": undefined",
+    "at": "2026-12-24T16:53:26.611Z"
+  },
   "records": [
     {
       "source": "bol",
