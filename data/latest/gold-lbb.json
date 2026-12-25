@@ -4,9 +4,12 @@
   "source_url": "https://www.laobullionbank.com/gold-market",
   "license": "Public price shown on the LBB website",
   "kind": "bank",
-  "stale": false,
+  "stale": true,
   "last_success_at": "2026-12-25T01:57:35.701Z",
-  "last_error": null,
+  "last_error": {
+    "message": "Download failed (https://laobullionbank.com/api/bullionmarkets/rategold): fetch failed",
+    "at": "2026-12-25T20:57:33.197Z"
+  },
   "records": [
     {
       "source": "gold-lbb",
