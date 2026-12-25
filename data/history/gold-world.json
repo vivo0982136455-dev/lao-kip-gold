@@ -285,5 +285,6 @@
 {"source":"gold-world","metric":"XAU_USD","value":3624.57,"unit":"USD per troy oz","fetched_at":"2026-12-24T02:48:03.091Z","source_date":"2026-12-24T02:32:00.648Z"},
 {"source":"gold-world","metric":"XAU_USD","value":3660.78,"unit":"USD per troy oz","fetched_at":"2026-12-24T09:32:29.425Z","source_date":"2026-12-24T09:17:00.614Z"},
 {"source":"gold-world","metric":"XAU_USD","value":3632.74,"unit":"USD per troy oz","fetched_at":"2026-12-24T16:53:26.611Z","source_date":"2026-12-24T16:38:00.606Z"},
-{"source":"gold-world","metric":"XAU_USD","value":3637.64,"unit":"USD per troy oz","fetched_at":"2026-12-24T21:42:17.833Z","source_date":"2026-12-24T21:27:00.599Z"}
+{"source":"gold-world","metric":"XAU_USD","value":3637.64,"unit":"USD per troy oz","fetched_at":"2026-12-24T21:42:17.833Z","source_date":"2026-12-24T21:27:00.599Z"},
+{"source":"gold-world","metric":"XAU_USD","value":3639.67,"unit":"USD per troy oz","fetched_at":"2026-12-25T01:57:31.906Z","source_date":"2026-12-25T01:42:00.665Z"}
 ]

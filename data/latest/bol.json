@@ -10,8 +10,8 @@
   "stale": true,
   "last_success_at": "2026-12-24T02:48:03.003Z",
   "last_error": {
-    "message": "bank's page: the rate table (\"Currency Code | Buy Rates | Sell Rates\") is not on the page · mirror: Missing or bad \"date\": undefined",
-    "at": "2026-12-24T16:53:26.611Z"
+    "message": "bank's page: no answer in 20 s from https://www.bol.gov.la/en/ExchangRate · mirror: Missing or bad \"date\": undefined",
+    "at": "2026-12-25T01:57:31.905Z"
   },
   "records": [
     {

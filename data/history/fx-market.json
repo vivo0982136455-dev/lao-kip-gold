@@ -256,5 +256,8 @@
 {"source":"fx-market","metric":"USD_THB","value":34.071202,"unit":"THB per USD","fetched_at":"2026-12-23T03:26:40.963Z","source_date":"2026-12-23T00:02:31.000Z"},
 {"source":"fx-market","metric":"THB_LAK","value":661.4078,"unit":"LAK per THB","fetched_at":"2026-12-24T02:48:04.871Z","source_date":"2026-12-24T00:02:31.000Z"},
 {"source":"fx-market","metric":"USD_LAK","value":22530.905347,"unit":"LAK per USD","fetched_at":"2026-12-24T02:48:04.871Z","source_date":"2026-12-24T00:02:31.000Z"},
-{"source":"fx-market","metric":"USD_THB","value":34.065076,"unit":"THB per USD","fetched_at":"2026-12-24T02:48:04.871Z","source_date":"2026-12-24T00:02:31.000Z"}
+{"source":"fx-market","metric":"USD_THB","value":34.065076,"unit":"THB per USD","fetched_at":"2026-12-24T02:48:04.871Z","source_date":"2026-12-24T00:02:31.000Z"},
+{"source":"fx-market","metric":"THB_LAK","value":662.0382,"unit":"LAK per THB","fetched_at":"2026-12-25T01:57:33.303Z","source_date":"2026-12-25T00:02:31.000Z"},
+{"source":"fx-market","metric":"USD_LAK","value":22442.331337,"unit":"LAK per USD","fetched_at":"2026-12-25T01:57:33.303Z","source_date":"2026-12-25T00:02:31.000Z"},
+{"source":"fx-market","metric":"USD_THB","value":33.898845,"unit":"THB per USD","fetched_at":"2026-12-25T01:57:33.303Z","source_date":"2026-12-25T00:02:31.000Z"}
 ]
