@@ -10,8 +10,8 @@
   "stale": true,
   "last_success_at": "2026-12-24T02:48:03.003Z",
   "last_error": {
-    "message": "bank's page: HTTP 404 from https://www.bol.gov.la/en/ExchangRate · mirror: Missing or bad \"date\": undefined",
-    "at": "2026-12-25T08:20:45.518Z"
+    "message": "bank's page: HTTP 404 from https://www.bol.gov.la/en/ExchangRate · mirror: Download failed (https://raw.githubusercontent.com/AllRates-Today/central-bank-exchange-rates/main/data/bol/latest.json): HTTP 503 from https://raw.githubusercontent.com/AllRates-Today/central-bank-exchange-rates/main/data/bol/latest.json",
+    "at": "2026-12-26T00:46:03.324Z"
   },
   "records": [
     {

@@ -5,7 +5,7 @@
   "license": "Free public API, no key",
   "kind": "market",
   "stale": false,
-  "last_success_at": "2026-12-25T20:57:26.976Z",
+  "last_success_at": "2026-12-26T00:46:03.736Z",
   "last_error": null,
   "records": [
     {
@@ -13,8 +13,8 @@
       "metric": "XAG_USD",
       "value": 42.622,
       "unit": "USD per troy oz",
-      "fetched_at": "2026-12-25T20:57:26.799Z",
-      "source_date": "2026-12-25T20:57:12.000Z"
+      "fetched_at": "2026-12-26T00:46:03.585Z",
+      "source_date": "2026-12-26T00:45:42.000Z"
     }
   ]
 }
