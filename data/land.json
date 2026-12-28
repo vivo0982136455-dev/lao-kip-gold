@@ -4,8 +4,11 @@
     "source_url": "https://laoofficialgazette.gov.la/index.php?r=site/listlegistioncp&agencies_id=34&old=0"
   },
   "checked_at": "2026-12-21T10:19:23.145Z",
-  "stale": false,
-  "last_error": null,
+  "stale": true,
+  "last_error": {
+    "message": "Too little read from the Gazette (18 provinces, 0 acts, 0 with a land price decision).",
+    "at": "2026-12-28T11:05:15.226Z"
+  },
   "provinces": {
     "Vientiane Capital": {"id":34,"acts":24,"stale":false,"decisions":[]},
     "Phongsaly": {"id":35,"acts":8,"stale":false,"decisions":[{"id":1951,"title":"ຂໍ້ຕົກລົງ ຂອງເຈົ້າແຂວງວ່າດ້ວຍການປະເມີນລາຄາທີ່ດິນໃນ 7 ເມືອງ ທົ່ວແຂວງ ຜົ່ງສາລີ","decided":"2021-10-05","posted":"2022-11-10","url":"https://laoofficialgazette.gov.la/index.php?r=site/display&id=1951","pdf":"https://laoofficialgazette.gov.la/kcfinder/upload/files/4637.%20%E0%BA%88%E0%BA%82%20%E0%BA%9C%E0%BA%A5%205.10.2021.pdf"}]},
