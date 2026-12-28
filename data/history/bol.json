@@ -21180,5 +21180,19 @@
 {"source":"bol","metric":"THB_LAK_buy","value":667.5,"unit":"LAK per THB","fetched_at":"2026-12-28T02:40:59.675Z","source_date":"2026-12-25"},
 {"source":"bol","metric":"THB_LAK_sell","value":677.6,"unit":"LAK per THB","fetched_at":"2026-12-28T02:40:59.675Z","source_date":"2026-12-25"},
 {"source":"bol","metric":"USD_LAK_buy","value":22512,"unit":"LAK per USD","fetched_at":"2026-12-28T02:40:59.675Z","source_date":"2026-12-25"},
-{"source":"bol","metric":"USD_LAK_sell","value":22735,"unit":"LAK per USD","fetched_at":"2026-12-28T02:40:59.675Z","source_date":"2026-12-25"}
+{"source":"bol","metric":"USD_LAK_sell","value":22735,"unit":"LAK per USD","fetched_at":"2026-12-28T02:40:59.675Z","source_date":"2026-12-25"},
+{"source":"bol","metric":"CNY_LAK_buy","value":3354,"unit":"LAK per CNY","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"CNY_LAK_sell","value":3379,"unit":"LAK per CNY","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"EUR_LAK_buy","value":24166,"unit":"LAK per EUR","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"EUR_LAK_sell","value":24410,"unit":"LAK per EUR","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"GBP_LAK_buy","value":28589,"unit":"LAK per GBP","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"GBP_LAK_sell","value":29161,"unit":"LAK per GBP","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"JPY_LAK_buy","value":140.34,"unit":"LAK per JPY","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"JPY_LAK_sell","value":143.15,"unit":"LAK per JPY","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"KRW_LAK_buy","value":16.34,"unit":"LAK per KRW","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"KRW_LAK_sell","value":16.65,"unit":"LAK per KRW","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"THB_LAK_buy","value":667.5,"unit":"LAK per THB","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"THB_LAK_sell","value":677.6,"unit":"LAK per THB","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"USD_LAK_buy","value":22514,"unit":"LAK per USD","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"},
+{"source":"bol","metric":"USD_LAK_sell","value":22737,"unit":"LAK per USD","fetched_at":"2026-12-28T10:28:57.015Z","source_date":"2026-12-28"}
 ]

@@ -5,40 +5,40 @@
   "license": "Gold Traders Association - personal, non-commercial use, with attribution",
   "kind": "market",
   "stale": false,
-  "last_success_at": "2026-12-28T02:41:08.082Z",
+  "last_success_at": "2026-12-28T10:29:03.432Z",
   "last_error": null,
   "records": [
     {
       "source": "gold-thai",
       "metric": "bar_buy",
-      "value": 58050,
+      "value": 57950,
       "unit": "THB per baht-weight",
-      "fetched_at": "2026-12-28T02:41:07.660Z",
-      "source_date": "2026-12-28T02:35:00.000Z"
+      "fetched_at": "2026-12-28T10:29:02.082Z",
+      "source_date": "2026-12-28T09:42:00.000Z"
     },
     {
       "source": "gold-thai",
       "metric": "bar_sell",
-      "value": 58250,
+      "value": 58150,
       "unit": "THB per baht-weight",
-      "fetched_at": "2026-12-28T02:41:07.660Z",
-      "source_date": "2026-12-28T02:35:00.000Z"
+      "fetched_at": "2026-12-28T10:29:02.082Z",
+      "source_date": "2026-12-28T09:42:00.000Z"
     },
     {
       "source": "gold-thai",
       "metric": "ornament_buy",
-      "value": 56895.48,
+      "value": 56789.36,
       "unit": "THB per baht-weight",
-      "fetched_at": "2026-12-28T02:41:07.660Z",
-      "source_date": "2026-12-28T02:35:00.000Z"
+      "fetched_at": "2026-12-28T10:29:02.082Z",
+      "source_date": "2026-12-28T09:42:00.000Z"
     },
     {
       "source": "gold-thai",
       "metric": "ornament_sell",
-      "value": 59050,
+      "value": 58950,
       "unit": "THB per baht-weight",
-      "fetched_at": "2026-12-28T02:41:07.660Z",
-      "source_date": "2026-12-28T02:35:00.000Z"
+      "fetched_at": "2026-12-28T10:29:02.082Z",
+      "source_date": "2026-12-28T09:42:00.000Z"
     }
   ]
 }
