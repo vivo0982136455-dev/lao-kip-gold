@@ -658,5 +658,9 @@
 {"source":"gold-thai","metric":"bar_buy","value":57600,"unit":"THB per baht-weight","fetched_at":"2027-01-01T02:56:00.507Z","source_date":"2027-01-01T02:01:00.000Z"},
 {"source":"gold-thai","metric":"bar_sell","value":57800,"unit":"THB per baht-weight","fetched_at":"2027-01-01T02:56:00.507Z","source_date":"2027-01-01T02:01:00.000Z"},
 {"source":"gold-thai","metric":"ornament_buy","value":56440.68,"unit":"THB per baht-weight","fetched_at":"2027-01-01T02:56:00.507Z","source_date":"2027-01-01T02:01:00.000Z"},
-{"source":"gold-thai","metric":"ornament_sell","value":58600,"unit":"THB per baht-weight","fetched_at":"2027-01-01T02:56:00.507Z","source_date":"2027-01-01T02:01:00.000Z"}
+{"source":"gold-thai","metric":"ornament_sell","value":58600,"unit":"THB per baht-weight","fetched_at":"2027-01-01T02:56:00.507Z","source_date":"2027-01-01T02:01:00.000Z"},
+{"source":"gold-thai","metric":"bar_buy","value":57600,"unit":"THB per baht-weight","fetched_at":"2027-01-02T03:45:45.520Z","source_date":"2027-01-02T02:02:00.000Z"},
+{"source":"gold-thai","metric":"bar_sell","value":57800,"unit":"THB per baht-weight","fetched_at":"2027-01-02T03:45:45.520Z","source_date":"2027-01-02T02:02:00.000Z"},
+{"source":"gold-thai","metric":"ornament_buy","value":56440.68,"unit":"THB per baht-weight","fetched_at":"2027-01-02T03:45:45.520Z","source_date":"2027-01-02T02:02:00.000Z"},
+{"source":"gold-thai","metric":"ornament_sell","value":58600,"unit":"THB per baht-weight","fetched_at":"2027-01-02T03:45:45.520Z","source_date":"2027-01-02T02:02:00.000Z"}
 ]
